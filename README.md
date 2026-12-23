@@ -73,10 +73,9 @@ reports enabled plugins, and container availability varies by deployment.
 | Knowledge domains | 150+ |
 | Microservices | 40 services in the current Studio Compose stack |
 
-The Studio download links on this page currently target the `v0.8.0-beta`
-artifacts — the latest published release in the Studio repository. No stable
-(non-beta) `v0.8.0` release exists yet; update the links and version labels
-together when a stable release is cut.
+The download section links to the web app and the beta request form, not to
+individual installer files. The version labels on the page follow the latest
+OmniBioAI Studio release.
 
 ---
 

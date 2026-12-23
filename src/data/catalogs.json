@@ -1,6 +1,6 @@
 [
   {
-    "value": "1000+",
+    "value": "360+ ",
     "label": "Workflows",
     "url": "https://docs.omnibioai.org/workflows-catalog/",
     "attributes": {"data-site-stat": "workflows"},
@@ -17,14 +17,14 @@
     }
   },
   {
-    "value": "501",
+    "value": "500+ ",
     "label": "Workbench plugins",
     "url": "https://docs.omnibioai.org/plugins/",
     "attributes": {"data-site-stat": "plugins"},
     "detail": "Across 22 categories, including 66 integrations"
   },
   {
-    "value": "12,276",
+    "value": "4500+ ",
     "label": "TES tool definitions",
     "url": "https://docs.omnibioai.org/tools/",
     "attributes": {"data-site-stat": "tes_tools"},
