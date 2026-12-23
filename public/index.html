@@ -164,8 +164,8 @@ section{position:relative;z-index:1;padding:6rem 2rem;max-width:1180px;margin:0 
 .f-desc{font-size:0.82rem;color:var(--text-muted);line-height:1.8;font-weight:300}
 
 /* ── Integrations ── */
-.int-summary{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.rem;margin:-1.5rem 0 1.5rem}
-.int-total{font-family:'JetBrains Mono',monospace;font-size:0.rem;color:var(--text-muted);letter-spacing:0.03em}
+.int-summary{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;margin:-1.5rem 0 1.5rem}
+.int-total{font-family:'JetBrains Mono',monospace;font-size:0.75rem;color:var(--text-muted);letter-spacing:0.03em}
 .int-total strong{color:var(--accent);font-weight:500}
 .int-docs-link{font-family:'JetBrains Mono',monospace;font-size:0.72rem;color:var(--accent);text-decoration:none;letter-spacing:0.03em}
 .int-docs-link:hover{text-decoration:underline}
@@ -191,7 +191,7 @@ section{position:relative;z-index:1;padding:6rem 2rem;max-width:1180px;margin:0 
 .int-grid.is-stack .int-card.stk-1{z-index:3;opacity:0.4;transform:translateY(8px) scale(0.96);pointer-events:none}
 .int-grid.is-stack .int-card.stk-2{z-index:2;opacity:0.18;transform:translateY(15px) scale(0.92);pointer-events:none}
 .int-grid.is-stack .int-card.stk-rest{z-index:1;opacity:0;transform:translateY(15px) scale(0.92);pointer-events:none}
-.int-grid.is-stack .int-card.stk-exit{z-index:5;opacity:0;transform:translateY(-8px) scale(0.97) rotateX(-deg);pointer-events:none}
+.int-grid.is-stack .int-card.stk-exit{z-index:5;opacity:0;transform:translateY(-8px) scale(0.97) rotateX(-75deg);pointer-events:none}
 @media(prefers-reduced-motion:reduce){.int-grid.is-stack .int-card{transition:none}}
 .int-card:hover{background:var(--surface)}
 .int-card::after{content:'↗';position:absolute;top:0.85rem;right:0.9rem;font-size:0.72rem;color:var(--text-dim);opacity:0;transition:opacity 0.2s}
@@ -205,7 +205,7 @@ section{position:relative;z-index:1;padding:6rem 2rem;max-width:1180px;margin:0 
 
 /* ── Catalogs ── */
 section.cat-section{padding-top:4rem;padding-bottom:4rem}
-.cat-head{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:0.rem;margin-bottom:1.5rem}
+.cat-head{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;margin-bottom:1.5rem}
 .cat-title{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,2.6vw,2.1rem);line-height:1.15;letter-spacing:-0.01em}
 .cat-grid{display:grid;grid-template-columns:repeat(5,1fr);padding:1px 0 0 1px}
 .cat-tile{display:flex;flex-direction:column;background:var(--bg2);border:1px solid var(--border);margin:-1px 0 0 -1px;padding:1.1rem 1.2rem;text-decoration:none;transition:background 0.2s}
@@ -255,11 +255,11 @@ section.cat-section{padding-top:4rem;padding-bottom:4rem}
 /* ── Genomes table ── */
 .genomes-wrap{overflow-x:auto}
 .genomes-table{width:100%;border-collapse:collapse;border:1px solid var(--border);font-size:0.82rem;min-width:720px}
-.genomes-table th{background:var(--bg2);border:1px solid var(--border);padding:0.rem 1rem;text-align:left;font-family:'JetBrains Mono',monospace;font-size:0.63rem;color:var(--accent);letter-spacing:0.08em;text-transform:uppercase;font-weight:400}
-.genomes-table td{border:1px solid var(--border);padding:0.rem 1rem;color:var(--text-muted);vertical-align:top;line-height:1.5}
+.genomes-table th{background:var(--bg2);border:1px solid var(--border);padding:0.75rem 1rem;text-align:left;font-family:'JetBrains Mono',monospace;font-size:0.63rem;color:var(--accent);letter-spacing:0.08em;text-transform:uppercase;font-weight:400}
+.genomes-table td{border:1px solid var(--border);padding:0.75rem 1rem;color:var(--text-muted);vertical-align:top;line-height:1.5}
 .genomes-table tr:hover td{background:var(--surface);color:var(--text)}
 .genome-species{font-weight:600;color:var(--text);font-size:0.83rem;display:block}
-.genome-common{font-size:0.rem;color:var(--text-dim);font-family:'JetBrains Mono',monospace}
+.genome-common{font-size:0.75rem;color:var(--text-dim);font-family:'JetBrains Mono',monospace}
 .genome-asm{font-family:'JetBrains Mono',monospace;font-size:0.68rem;color:var(--text-muted)}
 .idx-badge{font-family:'JetBrains Mono',monospace;font-size:0.58rem;border-radius:2px;padding:0.12rem 0.4rem;display:inline-block;margin:2px 2px 2px 0;white-space:nowrap}
 .idx-on{background:rgba(0,212,170,0.1);border:1px solid rgba(0,212,170,0.3);color:var(--accent)}
@@ -267,7 +267,7 @@ section.cat-section{padding-top:4rem;padding-bottom:4rem}
 .genome-legend{display:flex;gap:1.5rem;margin-top:1.25rem;flex-wrap:wrap;font-family:'JetBrains Mono',monospace;font-size:0.67rem;color:var(--text-dim)}
 .genome-legend>span{display:flex;align-items:center;gap:6px}
 .genome-legend .idx-badge{margin:0}
-.genome-note{margin-top:0.rem;font-size:0.75rem;color:var(--text-dim);font-weight:300}
+.genome-note{margin-top:0.75rem;font-size:0.75rem;color:var(--text-dim);font-weight:300}
 .genome-note a{color:var(--accent);text-decoration:none}
 .genome-note a:hover{text-decoration:underline}
 
